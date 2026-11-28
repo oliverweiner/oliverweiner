@@ -24,7 +24,6 @@
 
 ```txt
 name     oliver — olivrships
-mode     ship fast, iterate in public, let the models do the typing
 open to  commercial projects & collabs → dm on x
 ```
 
@@ -63,17 +62,12 @@ open to  commercial projects & collabs → dm on x
 
 ### `> now shipping`
 
-<table>
-  <tr>
-    <td>
-      <a href="https://unclutly.pages.dev"><b>unclutly</b></a> — <i>tidy every folder. lose nothing.</i><br>
-      a local AI that sorts your Desktop & Downloads. asks before it moves anything, never deletes, files never leave your machine.<br><br>
-      <a href="https://unclutly.pages.dev"><img src="https://img.shields.io/badge/download-111111?style=for-the-badge&logo=cloudflare&logoColor=white" alt="download"></a>
-      <a href="https://github.com/itszyless/unclutly-releases/releases"><img src="https://img.shields.io/github/v/release/itszyless/unclutly-releases?style=for-the-badge&label=release&labelColor=111111&color=333333" alt="latest release"></a>
-      <img src="https://img.shields.io/badge/windows_·_macos_·_linux-111111?style=for-the-badge" alt="windows, macos, linux">
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://unclutly.pages.dev"><img src="./assets/unclutly-card.svg" width="640" alt="unclutly — tidy every folder. lose nothing."></a>
+  <br><br>
+  <a href="https://unclutly.pages.dev"><img src="https://img.shields.io/badge/download-111111?style=for-the-badge&logo=cloudflare&logoColor=white" alt="download"></a>
+  <a href="https://github.com/itszyless/unclutly-releases/releases"><img src="https://img.shields.io/github/v/release/itszyless/unclutly-releases?style=for-the-badge&label=release&labelColor=111111&color=333333" alt="latest release"></a>
+</div>
 
 <div align="center">
   <br>
