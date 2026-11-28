@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="264" viewBox="0 0 640 264">
+<style>
+.bg{fill:#fafafa;stroke:#e4e4e4} .bar{fill:#111;opacity:.06}
+.dot{fill:#111;opacity:.25} .ttl{fill:#111;opacity:.45;font:12px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:2px}
+text.p,text.d,text.o{font:15px ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;opacity:0;animation:in .35s steps(4) forwards}
+.p{fill:#111;font-weight:700} .d{fill:#666} .o{fill:#111;font-weight:700}
+.cur{fill:#111;opacity:0;animation:in .1s 6.2s forwards, blink 1s 6.3s steps(1) infinite}
+@keyframes in{to{opacity:1}}
+@keyframes blink{0%{opacity:1}50%{opacity:0}}
+@media (prefers-color-scheme:dark){
+ .bg{fill:#0d1117;stroke:#30363d} .bar,.dot{fill:#f0f0f0} .ttl{fill:#f0f0f0}
+ .p,.o,.cur{fill:#f0f0f0} .d{fill:#8b949e}
+}
+</style>
+<rect class="bg" x="1" y="1" width="638" height="262" rx="12"/>
+<path class="bar" d="M13 1h614a12 12 0 0 1 12 12v18H1V13A12 12 0 0 1 13 1z"/>
+<rect class="dot" x="18" y="11" width="10" height="10" rx="2"/><rect class="dot" x="34" y="11" width="10" height="10" rx="2"/><rect class="dot" x="50" y="11" width="10" height="10" rx="2"/>
+<text class="ttl" x="320.0" y="21" text-anchor="middle">OLIVRSHIPS — SHIP.LOG</text>
+<text class="p" x="24" y="62" style="animation-delay:0.4s">$ claude &quot;build me the thing&quot;</text><text class="d" x="24" y="88" style="animation-delay:1.3s">  ▸ reading the idea ..............  ok</text><text class="d" x="24" y="114" style="animation-delay:2.2s">  ▸ scaffolding with cursor + v0 ..  ok</text><text class="d" x="24" y="140" style="animation-delay:3.1s">  ▸ wiring supabase + cloudflare ..  ok</text><text class="d" x="24" y="166" style="animation-delay:4.0s">  ▸ deploying to vercel ...........  ok</text><text class="o" x="24" y="192" style="animation-delay:4.9s">  ✓ shipped. idea → live in hours, not weeks.</text><text class="p" x="24" y="218" style="animation-delay:5.8s">$ next</text>
+<rect class="cur" x="84" y="205" width="9" height="16"/>
+</svg>
