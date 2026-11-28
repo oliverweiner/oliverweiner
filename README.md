@@ -1,104 +1,107 @@
+<div align="center">
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=4000&color=888888&center=true&vCenter=true&repeat=false&width=600&height=70&lines=Hey%2C+I'm+Oliver+and+I+ship!" alt="Hey, I'm Oliver and I ship!"/>
-</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.png">
+  <img src="./assets/wordmark-light.png" alt="olivrships" width="560">
+</picture>
 
-<p align="center">
-  IT Student · Developer · Aspiring Founder
-</p>
+<a href="https://x.com/olivrships">
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=20&duration=2600&pause=900&color=8B8B8B&center=true&vCenter=true&width=620&lines=i+don't+write+code.+i+direct+it.;ai-native+builder+%E2%80%94+idea+%E2%86%92+live+in+hours;shipping+products+in+public;currently+building%3A+vox" alt="typing intro">
+</a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/oliver-weiner-b33564442/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/olivrships">
-    <img src="https://cdn.simpleicons.org/x/888888" height="28" alt="X"/>
-  </a>
-</p>
+<br>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=oliverweiner&color=181818&style=flat-square&label=Profile+views" alt="Profile views"/>
-</p>
+<a href="https://x.com/olivrships"><img src="https://img.shields.io/badge/follow-@olivrships-111111?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="https://github.com/oliverweiner"><img src="https://img.shields.io/github/followers/oliverweiner?label=followers&style=for-the-badge&logo=github&logoColor=white&color=111111" alt="GitHub followers"></a>
 
----
+<br><br>
 
-## About me
+<img src="./assets/divider.svg" width="100%" alt="">
 
-I'm Oliver, an IT student at **HTL Spengergasse** in Austria and part of the **High Potential Program (HPP)**.
+</div>
 
-I'm passionate about software development, artificial intelligence, product development and entrepreneurship.
+### `> whoami`
 
-I enjoy experimenting with new technologies, solving problems and building digital products from the initial idea to deployment. I'm particularly interested in how AI is changing the way software is built and how individuals can turn their ideas into real businesses.
+```txt
+name     oliver — olivrships
+mode     ship fast, iterate in public, let the models do the typing
+focus    ai products · tools · things people actually use
+open to  commercial projects & collabs → dm on x
+```
 
-## How I build
+<div align="center">
+  <img src="./assets/shiplog.svg" width="640" alt="ship log: claude → cursor → supabase → vercel → shipped">
+</div>
 
-My workflow combines AI-assisted development with modern cloud infrastructure and developer tools.
+### `> my stack is a team of models`
 
-- **Plan:** Explore ideas, define features and design the architecture.
-- **Build:** Use Claude Code and ChatGPT to develop, experiment and solve technical problems.
-- **Review:** Understand the implementation, debug issues and improve the product.
-- **Deploy:** Use GitHub, Cloudflare and Supabase to bring projects online.
-- **Iterate:** Refine features, improve performance and learn from feedback.
+<table>
+  <tr>
+    <td><b>build</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude_Code-111111?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code">
+      <img src="https://img.shields.io/badge/Cursor-111111?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor">
+      <img src="https://img.shields.io/badge/Copilot-111111?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot">
+      <img src="https://img.shields.io/badge/Windsurf-111111?style=for-the-badge&logo=windsurf&logoColor=white" alt="Windsurf">
+    </td>
+  </tr>
+  <tr>
+    <td><b>think</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Claude-111111?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
+      <img src="https://img.shields.io/badge/Gemini-111111?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+      <img src="https://img.shields.io/badge/Perplexity-111111?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity">
+      <img src="https://img.shields.io/badge/DeepSeek-111111?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek">
+    </td>
+  </tr>
+  <tr>
+    <td><b>design</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/v0-111111?style=for-the-badge&logo=v0&logoColor=white" alt="v0">
+      <img src="https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
+      <img src="https://img.shields.io/badge/ElevenLabs-111111?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs">
+    </td>
+  </tr>
+  <tr>
+    <td><b>ship</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+      <img src="https://img.shields.io/badge/Supabase-111111?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+      <img src="https://img.shields.io/badge/Cloudflare-111111?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
+      <img src="https://img.shields.io/badge/n8n-111111?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+    </td>
+  </tr>
+  <tr>
+    <td><b>local</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama">
+      <img src="https://img.shields.io/badge/Hugging_Face-111111?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face">
+    </td>
+  </tr>
+</table>
 
-My goal isn't just to write code. It's to build useful products, understand the systems behind them and continuously improve as a developer and entrepreneur.
+### `> now shipping`
 
-## My toolkit
+<table>
+  <tr>
+    <td width="140" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/vox-dark.png">
+        <img src="./assets/vox-light.png" alt="vox" width="120">
+      </picture>
+    </td>
+    <td>
+      <b>vox</b> — <i>one-line description of what vox does.</i><br>
+      <sub>status: building in public · follow along on <a href="https://x.com/olivrships">x</a></sub>
+    </td>
+  </tr>
+</table>
 
-### AI & Development
-
-<p>
-  <a href="https://claude.com/product/claude-code">
-    <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" height="42" alt="Claude Code" title="Claude Code"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://chatgpt.com">
-    <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" height="42" alt="ChatGPT" title="ChatGPT"/>
-  </a>
-</p>
-
-Claude Code · ChatGPT
-
-### Infrastructure & Services
-
-<p>
-  <a href="https://cloudflare.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" height="42" alt="Cloudflare" title="Cloudflare Pages & Workers"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://supabase.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="42" alt="Supabase" title="Supabase"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://resend.com">
-    <img src="https://cdn.simpleicons.org/resend/888888" height="42" alt="Resend" title="Resend"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://stripe.com">
-    <img src="https://cdn.simpleicons.org/stripe/635BFF" height="42" alt="Stripe" title="Stripe"/>
-  </a>
-</p>
-
-Cloudflare Pages & Workers · Supabase · Resend · Stripe
-
-### Developer Tools
-
-<p>
-  <a href="https://git-scm.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="42" alt="Git" title="Git"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com">
-    <img src="https://cdn.simpleicons.org/github/888888" height="42" alt="GitHub" title="GitHub"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://code.visualstudio.com">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="42" alt="VS Code" title="VS Code"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.jetbrains.com/idea/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="42" alt="IntelliJ IDEA" title="IntelliJ IDEA"/>
-  </a>
-</p>
-
-Git · GitHub · VS Code · IntelliJ IDEA
+<div align="center">
+  <br>
+  <img src="./assets/divider.svg" width="100%" alt="">
+  <br><br>
+  <sub>built with ai, directed by a human.</sub>
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=oliverweiner&label=visitors&color=111111&style=flat-square" alt="visitors">
+</div>
