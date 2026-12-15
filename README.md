@@ -6,7 +6,7 @@
 </picture>
 
 <a href="https://x.com/olivrships">
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=20&duration=2600&pause=900&color=8B8B8B&center=true&vCenter=true&width=620&lines=i+don't+write+code.+i+direct+it.;ai-native+builder+%E2%80%94+idea+%E2%86%92+live+in+hours;shipping+in+public;now+shipping%3A+unclutly" alt="typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=20&duration=2600&pause=900&color=8B8B8B&center=true&vCenter=true&width=620&lines=i+don't+write+code.+i+direct+it.;ai-native+builder+%E2%80%94+idea+%E2%86%92+live+in+hours;shipping+in+public;now+shipping%3A+unclutly;also+building%3A+bettts+casino" alt="typing intro">
 </a>
 
 <br>
@@ -68,6 +68,31 @@ open to  commercial projects & collabs → dm on x
   <a href="https://unclutly.pages.dev"><img src="https://img.shields.io/badge/download-111111?style=for-the-badge&logo=cloudflare&logoColor=white" alt="download"></a>
   <a href="https://github.com/itszyless/unclutly-releases/releases"><img src="https://img.shields.io/github/v/release/itszyless/unclutly-releases?style=for-the-badge&label=release&labelColor=111111&color=333333" alt="latest release"></a>
 </div>
+
+### `> also building`
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bettts-dark.gif">
+    <img src="./assets/bettts-light.gif" alt="bettts" width="300">
+  </picture>
+  <br>
+  <sub>the play-money casino — zero risk, all thrill.</sub>
+  <br><br>
+  <img src="./assets/bettts-home.jpg" width="640" alt="bettts home page">
+  <br><br>
+  <img src="./assets/bettts-games.webp" width="640" alt="17 bettts original games">
+  <br><br>
+  <img src="https://img.shields.io/badge/17_original_games-111111?style=for-the-badge" alt="17 original games">
+  <img src="https://img.shields.io/badge/play_money_only-111111?style=for-the-badge" alt="play money only">
+  <img src="https://img.shields.io/badge/private_beta-333333?style=for-the-badge" alt="private beta">
+</div>
+
+```txt
+what     crash, mines, plinko, cases, dragon tower, blackjack + 11 more — all originals
+money    100% fake. nothing to deposit, nothing to cash out. just for fun.
+built    idea → playable casino with live wins, bet replays & two themes
+```
 
 <div align="center">
   <br>
