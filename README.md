@@ -6,7 +6,7 @@
 </picture>
 
 <a href="https://x.com/olivrships">
-  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=20&duration=2600&pause=900&color=8B8B8B&center=true&vCenter=true&width=620&lines=i+don't+write+code.+i+direct+it.;ai-native+builder+%E2%80%94+idea+%E2%86%92+live+in+hours;shipping+in+public;now+shipping%3A+unclutly;also+building%3A+bettts+casino" alt="typing intro">
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&size=20&duration=2600&pause=900&color=8B8B8B&center=true&vCenter=true&width=620&lines=i+don't+write+code.+i+direct+it.;ai-native+builder+%E2%80%94+idea+%E2%86%92+live+in+hours;shipping+in+public;now+shipping%3A+bettts+casino" alt="typing intro">
 </a>
 
 <br>
@@ -79,7 +79,7 @@ open to  commercial projects & collabs → dm on x
   <br>
   <sub>the play-money casino — zero risk, all thrill.</sub>
   <br><br>
-  <img src="./assets/bettts-home.jpg" width="640" alt="bettts home page">
+  <img src="./assets/bettts-home.webp" width="640" alt="bettts home page">
   <br><br>
   <img src="./assets/bettts-games.webp" width="640" alt="17 bettts original games">
   <br><br>

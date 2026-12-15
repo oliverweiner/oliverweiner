@@ -1,0 +1,31 @@
+# Keeps the Bettts game count in this README in sync with the live site.
+# Set the repository variable BETTTS_STATS_URL (Settings > Secrets and variables > Actions > Variables),
+# e.g. https://bettts.pages.dev/stats.json. Until it is set, this does nothing.
+name: Bettts stats
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [bettts-updated]
+permissions:
+  contents: write
+concurrency: { group: bettts-stats, cancel-in-progress: true }
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node .github/scripts/bettts-stats.js
+        env:
+          BETTTS_STATS_URL: ${{ vars.BETTTS_STATS_URL }}
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet; then echo "Up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update Bettts game count"
+          git push
