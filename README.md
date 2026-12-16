@@ -79,19 +79,20 @@ open to  commercial projects & collabs → dm on x
   <br>
   <sub>the play-money casino — zero risk, all thrill.</sub>
   <br><br>
-  <img src="./assets/bettts-home.webp" width="640" alt="bettts home page">
+  <a href="https://bettts.pages.dev"><img src="./assets/bettts-home.webp" width="640" alt="bettts home page"></a>
   <br><br>
   <img src="./assets/bettts-games.webp" width="640" alt="17 bettts original games">
   <br><br>
   <img src="https://img.shields.io/badge/17_original_games-111111?style=for-the-badge" alt="17 original games">
   <img src="https://img.shields.io/badge/play_money_only-111111?style=for-the-badge" alt="play money only">
-  <img src="https://img.shields.io/badge/private_beta-333333?style=for-the-badge" alt="private beta">
+  <a href="https://bettts.pages.dev"><img src="https://img.shields.io/badge/%E2%96%B6%20play%20now-bettts.pages.dev-1475e1?style=for-the-badge" alt="play now at bettts.pages.dev"></a>
 </div>
 
 ```txt
 what     crash, mines, plinko, cases, dragon tower, blackjack + 11 more — all originals
 money    100% fake. nothing to deposit, nothing to cash out. just for fun.
 built    idea → playable casino with live wins, bet replays & two themes
+play     https://bettts.pages.dev
 ```
 
 <div align="center">
